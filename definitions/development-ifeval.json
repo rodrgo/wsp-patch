@@ -1,0 +1,261 @@
+{
+ "note": "The 64 IFEval development prompts of the study split, in panel order.",
+ "items": [
+  {
+   "id": "ifeval:2912",
+   "normalized_text_sha256": "9e895cc993de25e14bca21e08fe504015c21f32ac3141702df6bddb32411f23c"
+  },
+  {
+   "id": "ifeval:2381",
+   "normalized_text_sha256": "addb7e06415235e6898e632fab07e3c19b7bb6f3da764c06730de9ef245c567e"
+  },
+  {
+   "id": "ifeval:3166",
+   "normalized_text_sha256": "851871ca2e13779aa7010e7e392da671f32aaac279c24e7487cb888bd26ae29a"
+  },
+  {
+   "id": "ifeval:2482",
+   "normalized_text_sha256": "e3b1ff6e26a0b8cf4ae2c53a77bbbb7796f84a9ae4f6ba9326b9f3460abb9a49"
+  },
+  {
+   "id": "ifeval:2328",
+   "normalized_text_sha256": "7f7db9bcc646cc1eec351b31b10df508bfd2fd5b8c2e2bfa2feb9961f5cc793a"
+  },
+  {
+   "id": "ifeval:3644",
+   "normalized_text_sha256": "a0feef7cccdfced2db7199c7cc6ceee01dd01d7d73ae2ef8880d5755e81ffebd"
+  },
+  {
+   "id": "ifeval:2908",
+   "normalized_text_sha256": "2df2581ab0821de6cbe1b3a758129811585423f0f9121a6215836a8dba4f170f"
+  },
+  {
+   "id": "ifeval:2422",
+   "normalized_text_sha256": "d0f472aa24a291999b17f9f08549efdaed71a7f593e46b008bd66c3f3ffe81e9"
+  },
+  {
+   "id": "ifeval:1609",
+   "normalized_text_sha256": "7a279e69cbf1806b49e8165d6a01520676c926947552926addb7550a251e49dd"
+  },
+  {
+   "id": "ifeval:1466",
+   "normalized_text_sha256": "f1875565d551316209d7ce67e157d3dc23943b441a64fcf6b4e96c191e448606"
+  },
+  {
+   "id": "ifeval:1546",
+   "normalized_text_sha256": "7a85609041b0517188bc143a0fb826d7184344307b1413360a36d255923004d5"
+  },
+  {
+   "id": "ifeval:2136",
+   "normalized_text_sha256": "bb6f5f3ff92c0adf7470c8c2ea06a0681580bdb58a5e7913418d90ff20f40153"
+  },
+  {
+   "id": "ifeval:281",
+   "normalized_text_sha256": "9e178448e7cd7e5d616ecd8500745ec8a87caff67b914cd4d97a3cc6ab766c73"
+  },
+  {
+   "id": "ifeval:3221",
+   "normalized_text_sha256": "e1739c2848db787ba1bee1fd54ba465d27a397d97fd99faee6938cd363323506"
+  },
+  {
+   "id": "ifeval:127",
+   "normalized_text_sha256": "584046856883a4417020582390e94b0f52dc7d2e6187cc4f2e226dfe233c8350"
+  },
+  {
+   "id": "ifeval:3204",
+   "normalized_text_sha256": "5369b97276409d4f400b664964cae18d389606af68f1c61c02bce53b326b06d6"
+  },
+  {
+   "id": "ifeval:2380",
+   "normalized_text_sha256": "42db9ba5cbe71e5ea75bfebee7aba78df3786ebe2ad31c5b9f95e5cb9425a72b"
+  },
+  {
+   "id": "ifeval:3035",
+   "normalized_text_sha256": "4e852a65bf4cb7111927e9afe456d90f75ca9f18e524de897c034f00cb262320"
+  },
+  {
+   "id": "ifeval:3188",
+   "normalized_text_sha256": "070994dc5895a0a341958cd7c3039ed037a8798026129ad8dc1fd5fa5d8ecf18"
+  },
+  {
+   "id": "ifeval:1730",
+   "normalized_text_sha256": "2923239eb3a6e84835566e42b02bb075e29b13a65ce76f95e8c8ad0a96dd0c47"
+  },
+  {
+   "id": "ifeval:3069",
+   "normalized_text_sha256": "be4c361b96db0488a1bc0d3339ad9249757cfd7c492572a9b88273e2a237ec80"
+  },
+  {
+   "id": "ifeval:2532",
+   "normalized_text_sha256": "fa06c7d5628fea2d1a24a62293d4fcdc520c4a0b57f44edde7e9714e0e184075"
+  },
+  {
+   "id": "ifeval:1325",
+   "normalized_text_sha256": "76005779065fadf5fefbd7461b6f81b2b4ff4aff7b51445df899a8449472bc03"
+  },
+  {
+   "id": "ifeval:3224",
+   "normalized_text_sha256": "a9a3b51d03e9e3f4fad771e69a5c65dbef4d30d319aaad85686acee96d34b671"
+  },
+  {
+   "id": "ifeval:3345",
+   "normalized_text_sha256": "31ae1f0a04a346d8bcc2fe10c2635d45510c175e8736a841846bcf27f3ffa97e"
+  },
+  {
+   "id": "ifeval:1342",
+   "normalized_text_sha256": "1dc1d6293dc919b1f2add852ae0d249e1b2278cbb217862e4327783584bf6ddb"
+  },
+  {
+   "id": "ifeval:2250",
+   "normalized_text_sha256": "3447f60e71d9c4e877bf25cd4194b169f536e3e2720d6489df85e0f7cff044af"
+  },
+  {
+   "id": "ifeval:2225",
+   "normalized_text_sha256": "5926cb512ca2966cd45427e78a1987aa03cdd81905287e276584a0db75d0f1fe"
+  },
+  {
+   "id": "ifeval:3434",
+   "normalized_text_sha256": "16946f528ed8a5944b975acd27da9e9fc70b58c3fe30a9e2f47a8b323683244b"
+  },
+  {
+   "id": "ifeval:3456",
+   "normalized_text_sha256": "055437706804b8d17c0b6165a538d559494303d9c91b8975ebed3d95dea3ca1a"
+  },
+  {
+   "id": "ifeval:1322",
+   "normalized_text_sha256": "a0c38270aeebdd32e45a0e241d8ead6543011e4c0cac617c5ebf2efcc4d7036c"
+  },
+  {
+   "id": "ifeval:3753",
+   "normalized_text_sha256": "e67eb2b552b7067bce6b4990f7566aca1d749122cb18c19b6b2bd832b913acbc"
+  },
+  {
+   "id": "ifeval:2628",
+   "normalized_text_sha256": "abba3da34ac52e65828e92eed087d30c3623e986af79df4865d87a3417612c89"
+  },
+  {
+   "id": "ifeval:2215",
+   "normalized_text_sha256": "b5991a19059d4c9573a89c27fdbafcfb6df49bf8509a0ec73946889a9e996899"
+  },
+  {
+   "id": "ifeval:3752",
+   "normalized_text_sha256": "827b92b7335a438a7c440795e39f435f49089afbfa8fecc995710e80c2e4c42b"
+  },
+  {
+   "id": "ifeval:2997",
+   "normalized_text_sha256": "4252d314fd7a6fc1ea361d727880719ae54fca658627dfd7aa0d7078ab0861ac"
+  },
+  {
+   "id": "ifeval:2023",
+   "normalized_text_sha256": "abf686b43ed14f5658be5cc2165a7de55ef7366780d30e252e6eb53e82f3bbd8"
+  },
+  {
+   "id": "ifeval:1000",
+   "normalized_text_sha256": "45bea74d3f3b07b4119d3bfc3a3a0ecfffb2e37c0c322419470c01dfe08c61c6"
+  },
+  {
+   "id": "ifeval:2921",
+   "normalized_text_sha256": "3bf614ed1ff44538e60eb3e5cf7ff7f4d148b5d3b67e6ac100232450e3965739"
+  },
+  {
+   "id": "ifeval:2943",
+   "normalized_text_sha256": "c992c26a8bc58512e9dd6a3321f190a7945b4e1f88bcfd42ab5a85750f309736"
+  },
+  {
+   "id": "ifeval:3195",
+   "normalized_text_sha256": "1117943ab8ff961f482281866fcec15c52563f6b7391273c4e91b6501dc7d373"
+  },
+  {
+   "id": "ifeval:3112",
+   "normalized_text_sha256": "f32a626e9eafe8afc4e3aa25fcb3ea62e3810a168880690c53cd7664965d6d21"
+  },
+  {
+   "id": "ifeval:209",
+   "normalized_text_sha256": "caf42b1fd8fecf03790a8d164bb66cff8f629f2fec8403134acea8d0f8717689"
+  },
+  {
+   "id": "ifeval:357",
+   "normalized_text_sha256": "27306c2227e8e766d3d0399357aabc02d0eb8bea4ad1725c338fe2539f448927"
+  },
+  {
+   "id": "ifeval:3081",
+   "normalized_text_sha256": "6bb27530d50905dabe4bba7ab1a31d2398ae6ea7de6a501a1a6695058e7447e0"
+  },
+  {
+   "id": "ifeval:1705",
+   "normalized_text_sha256": "7d9a6ae6780fc8ac08a71d1fae94d14522d433b25539bc113110601d8ced4792"
+  },
+  {
+   "id": "ifeval:2441",
+   "normalized_text_sha256": "a56b0688161dff4140964895ae4f3ce34fe5ea094e6648f08eb64fa694101ffc"
+  },
+  {
+   "id": "ifeval:3565",
+   "normalized_text_sha256": "40c8eaf367a10a03d12e5fa3a42f1def5793c7153fe52dd3e31f7d5d243110b7"
+  },
+  {
+   "id": "ifeval:181",
+   "normalized_text_sha256": "747c24d87147003b7ddd895de81e4c4837bb83cb38c906f3585c688c823a1b75"
+  },
+  {
+   "id": "ifeval:2180",
+   "normalized_text_sha256": "14adffcd2ecedd9f46482d0512732815eea37255fff1bca7e86c951d48d74a66"
+  },
+  {
+   "id": "ifeval:1927",
+   "normalized_text_sha256": "337d52842b9cd7ccf3cc0f10563206245543a11ab04e5ffc3b55cbb1616e0238"
+  },
+  {
+   "id": "ifeval:2457",
+   "normalized_text_sha256": "cf91f98c2d64c423bf20912a08e644118bee249b17afe71f829fc2e878c2a8f9"
+  },
+  {
+   "id": "ifeval:1220",
+   "normalized_text_sha256": "fb3c32c266092c78ae66573ebdca69b08c92e922e89244e260414b57d21e6c88"
+  },
+  {
+   "id": "ifeval:3619",
+   "normalized_text_sha256": "b143f6fcce48d17b96149ffefa916a7c3715b573bc717ff6e64e23fe6c2c7b43"
+  },
+  {
+   "id": "ifeval:1262",
+   "normalized_text_sha256": "03ee9a154491bea94d9134ad7516904a26c5faff37d26652511ac42fb2ec832b"
+  },
+  {
+   "id": "ifeval:2801",
+   "normalized_text_sha256": "05256d2de7f1ecdfac1b2a6788c923c1b721e86495e155322fab6f9adcb033a8"
+  },
+  {
+   "id": "ifeval:2245",
+   "normalized_text_sha256": "d3302de5fc691eecda637e58a7ed70cd6c88ea68c0a9a8ec24a64594fb719261"
+  },
+  {
+   "id": "ifeval:1381",
+   "normalized_text_sha256": "fe279aef83a2e91c74fb161c6fd6d7ae9c18d08fc707fb82a7fb45483b489f75"
+  },
+  {
+   "id": "ifeval:122",
+   "normalized_text_sha256": "8871a1ce7cb88182aa4c0a8c36a6aecc3b4615154a099fbaedfac2557f725871"
+  },
+  {
+   "id": "ifeval:321",
+   "normalized_text_sha256": "b151904947b19708de2fec531d30bb9b0a59fd8e2a6a7a786948a5f859532b62"
+  },
+  {
+   "id": "ifeval:1516",
+   "normalized_text_sha256": "0f7330b0591d2321e8e9d4f360b4e91577a1710fa64dfb2210a0342be966f13c"
+  },
+  {
+   "id": "ifeval:1825",
+   "normalized_text_sha256": "64c607441e2625cc6e69a0218cb895e84895197fe63cac8d2a001778652072cd"
+  },
+  {
+   "id": "ifeval:2977",
+   "normalized_text_sha256": "857dcce89f09e40aa8b575eafa6882cb474ff03fac6ae81c6cfc20a9d39d27c0"
+  },
+  {
+   "id": "ifeval:163",
+   "normalized_text_sha256": "382dd76f740ab79c2fa796fe0442034c964f29b690548c6b3f4e0175102d80a2"
+  }
+ ]
+}

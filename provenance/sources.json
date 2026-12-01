@@ -1,0 +1,61 @@
+{
+  "modal_docs": [
+    "https://modal.com/docs/guide/function-invocation-methods"
+  ],
+  "model_card_observations": {
+    "locally_verified": false,
+    "reference_weight_filename": "model.safetensors-00001-of-00001.safetensors",
+    "reported_working_versions": {
+      "math-verify": "0.9.0",
+      "transformers": "5.20.2",
+      "vllm": "0.33.0"
+    },
+    "url": "https://huggingface.co/RikiyaT/Qwen3.5-0.8B-weight-space-programming"
+  },
+  "recorded_utc": "2026-11-14T17:39:54.501619+00:00",
+  "reference_model_revision": "d1671a178705bcab7644806d23c535517f35723b",
+  "reference_revision_url": "https://huggingface.co/RikiyaT/Qwen3.5-0.8B-weight-space-programming/commit/d1671a178705bcab7644806d23c535517f35723b",
+  "repair_repository_revision": "4d09ba6d6a7e891dd8063974dfe81b3d78e3494f",
+  "upstream_files": [
+    {
+      "path": "provenance/upstream/LICENSE",
+      "sha256": "9c1b1829c7556ff0021daf61270c4131e3b77e83ed9251da07cbf6d8ad29c6a5",
+      "url": "https://github.com/RikiyaT/lm_understand-logs/blob/4d09ba6d6a7e891dd8063974dfe81b3d78e3494f/LICENSE"
+    },
+    {
+      "path": "provenance/upstream/exp8_math/README.md",
+      "sha256": "684c1de9145fafcc95a6023b747014bbb09207cc2f18e7178c024ce46da4d05b",
+      "url": "https://github.com/RikiyaT/lm_understand-logs/blob/4d09ba6d6a7e891dd8063974dfe81b3d78e3494f/exp8_math/README.md"
+    },
+    {
+      "path": "provenance/upstream/exp8_math/code/apply_edit.py",
+      "sha256": "d7379432076091962fe2488c806ea1fde6587e1c7fd22d31a4ac00d3075f5368",
+      "url": "https://github.com/RikiyaT/lm_understand-logs/blob/4d09ba6d6a7e891dd8063974dfe81b3d78e3494f/exp8_math/code/apply_edit.py"
+    },
+    {
+      "path": "provenance/upstream/exp8_math/code/mathqa.py",
+      "sha256": "d3d3fc3b47b857c2e358912dbed6881a4363dcacc38d2f7720a762d57a34f9c8",
+      "url": "https://github.com/RikiyaT/lm_understand-logs/blob/4d09ba6d6a7e891dd8063974dfe81b3d78e3494f/exp8_math/code/mathqa.py"
+    },
+    {
+      "path": "provenance/upstream/exp8_math/code/profiles.py",
+      "sha256": "5aa6d974cd9c7f1eea509cbf29e3ce3467723d31a555630b36f51d332d1d03c4",
+      "url": "https://github.com/RikiyaT/lm_understand-logs/blob/4d09ba6d6a7e891dd8063974dfe81b3d78e3494f/exp8_math/code/profiles.py"
+    },
+    {
+      "path": "provenance/upstream/exp8_math/code/st_numpy.py",
+      "sha256": "7bbb0c9e3d25fb130dfbb18af1491533db8b3deee409cc35c50ef4ad2da46b85",
+      "url": "https://github.com/RikiyaT/lm_understand-logs/blob/4d09ba6d6a7e891dd8063974dfe81b3d78e3494f/exp8_math/code/st_numpy.py"
+    },
+    {
+      "path": "provenance/upstream/exp8_math/runs/p50c/edit/manifest.json",
+      "sha256": "fd1694e37d8e6adcc3f719476063dd65c29bfbce5da933bb2c463ac620767a12",
+      "url": "https://github.com/RikiyaT/lm_understand-logs/blob/4d09ba6d6a7e891dd8063974dfe81b3d78e3494f/exp8_math/runs/p50c/edit/manifest.json"
+    },
+    {
+      "path": "provenance/upstream/exp8_math/runs/p50c/work_notes/final_report.md",
+      "sha256": "4840ae7b67e7a399a49d666c9aeb4c851e7e971db7c8ed2d1e08a515f36206d0",
+      "url": "https://github.com/RikiyaT/lm_understand-logs/blob/4d09ba6d6a7e891dd8063974dfe81b3d78e3494f/exp8_math/runs/p50c/work_notes/final_report.md"
+    }
+  ]
+}

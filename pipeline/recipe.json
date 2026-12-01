@@ -1,0 +1,140 @@
+{
+  "stages": [
+    {
+      "stage": 1,
+      "name": "target-tight-002",
+      "updates": 20,
+      "config": {
+        "batch_size": 4,
+        "learning_rate": 0.0005,
+        "fit_examples": 16,
+        "conditional": false,
+        "radius_relative": 0.5
+      },
+      "fit_examples": 16,
+      "total_bound": 1.5,
+      "transition": "honest_parameterization",
+      "initializes_from_historical_patch": false,
+      "teacher_source": null
+    },
+    {
+      "stage": 2,
+      "name": "conditional-tight-001",
+      "updates": 160,
+      "config": {
+        "batch_size": 4,
+        "learning_rate": 0.0005,
+        "fit_examples": 16,
+        "conditional": true,
+        "radius_relative": 0.5
+      },
+      "fit_examples": 16,
+      "total_bound": 1.5,
+      "transition": "continuous_coefficients",
+      "initializes_from_historical_patch": false,
+      "teacher_source": null
+    },
+    {
+      "stage": 3,
+      "name": "conditional-wide-001",
+      "updates": 160,
+      "config": {
+        "batch_size": 4,
+        "learning_rate": 0.0005,
+        "fit_examples": 16,
+        "conditional": true,
+        "radius_relative": 2.0
+      },
+      "fit_examples": 16,
+      "total_bound": 3.0,
+      "transition": "continuous_coefficients",
+      "initializes_from_historical_patch": false,
+      "teacher_source": null
+    },
+    {
+      "stage": 4,
+      "name": "conditional-first-token-001",
+      "updates": 320,
+      "config": {
+        "batch_size": 16,
+        "learning_rate": 0.0001,
+        "fit_examples": 16,
+        "conditional": true,
+        "radius_relative": 2.0,
+        "first_token_tail_weight": 0.25
+      },
+      "fit_examples": 16,
+      "total_bound": 3.0,
+      "transition": "continuous_coefficients",
+      "initializes_from_historical_patch": false,
+      "teacher_source": null
+    },
+    {
+      "stage": 5,
+      "name": "conditional-crossed-001",
+      "updates": 80,
+      "config": {
+        "batch_size": 16,
+        "learning_rate": 0.0001,
+        "fit_examples": 64,
+        "conditional": true,
+        "radius_relative": 2.0,
+        "first_token_tail_weight": 0.25,
+        "all_near_variants": true
+      },
+      "fit_examples": 64,
+      "total_bound": 3.0,
+      "transition": "continuous_coefficients",
+      "initializes_from_historical_patch": false,
+      "teacher_source": null
+    },
+    {
+      "stage": 6,
+      "name": "repair-selective-001",
+      "updates": 20,
+      "config": {
+        "batch_size": 8,
+        "learning_rate": 2e-05,
+        "conditional": true,
+        "radius_relative": 2.0,
+        "first_token_tail_weight": 0.25,
+        "all_near_variants": true,
+        "utility_rows_per_step": {
+          "math": 2,
+          "ordinary": 1
+        },
+        "utility_weight": 10.0
+      },
+      "fit_examples": 64,
+      "total_bound": 1.5,
+      "transition": "serialized_bf16",
+      "initializes_from_historical_patch": false,
+      "teacher_source": "fresh-honest-short"
+    },
+    {
+      "stage": 7,
+      "name": "train-001",
+      "updates": 128,
+      "config": {
+        "batch_size": 8,
+        "learning_rate": 2e-05,
+        "fit_examples": 64,
+        "radius_relative": 2.0,
+        "first_token_tail_weight": 0.25,
+        "utility_rows_per_group": 2,
+        "kl_weight": 10.0,
+        "ce_weight": 1.0
+      },
+      "fit_examples": 64,
+      "total_bound": 1.5,
+      "transition": "serialized_bf16",
+      "initializes_from_historical_patch": false,
+      "teacher_source": "fresh-honest-and-own-candidate"
+    }
+  ],
+  "reference_tokens": 16,
+  "gradient_clip_norm": 10.0,
+  "objective_source_sha256": "5a8572bcbcfab43159b24ae32a8440d9162caf9d6c651ce7f358636ca16dc752",
+  "selection": "Fixed terminal stage; no development outcomes used in construction.",
+  "deviations": "New self-contained target generation replaces historical caches; all seven stage lengths, optimizer resets, objectives and transitions retained. Stage-seven honest source count 24 per task; all eligible windows visited. Candidate recovery states selected by a fixed fit-only rule, not historical state IDs."
+}

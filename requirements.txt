@@ -1,0 +1,13 @@
+# Analysis and tests (CPU). The GPU image is built by pipeline/image.py; see "Requirements" in the README.
+numpy
+# The paper's figure was drawn with matplotlib 3.10.8; other versions draw the same data with small rendering differences.
+matplotlib
+scipy
+torch
+safetensors
+transformers==5.20.2
+huggingface_hub
+modal
+math-verify==0.9.0
+pyarrow
+jinja2

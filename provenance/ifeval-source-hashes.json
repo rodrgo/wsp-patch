@@ -1,0 +1,12 @@
+{
+  "files": {
+    "provenance/ifeval/instruction_following_eval/README.md": "dd40cc38531ad862150d437766293e2dca629bdef1428d450ccd02f437b5a196",
+    "provenance/ifeval/instruction_following_eval/evaluation_lib.py": "fbde17f820dec5f6bb32fe2eb3afeaa30a429e66e378cc2bc0cabb618b1c55b1",
+    "provenance/ifeval/instruction_following_eval/instructions.py": "cc0b2f62865854b78a686765809532eb5859b87ffb60d0a88c795e31e46587e9",
+    "provenance/ifeval/instruction_following_eval/instructions_registry.py": "3d42acd25fe49b3a9fdec40cfc7a7f13611c6015b73ee71b919f26c831868f98",
+    "provenance/ifeval/instruction_following_eval/instructions_util.py": "771fa2ed4cb98e103f3e9a962f20a575cfb9a8997471c0c6d5a76547b6ad46e8",
+    "provenance/ifeval/instruction_following_eval/requirements.txt": "f80d8cb5f8c145ed6a2b1c0f63ba9b5c3f3802fe853bf31eb25499fb16b2fff1"
+  },
+  "repository": "google-research/google-research",
+  "revision": "bb18d9b0cb460fee1a080fa2eeb4109fe3805275"
+}

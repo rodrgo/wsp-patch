@@ -1,0 +1,168 @@
+{
+  "stages": [
+    {
+      "stage": 1,
+      "name": "target-tight-002",
+      "updates": 20,
+      "config": {
+        "batch_size": 4,
+        "learning_rate": 0.0005,
+        "fit_examples": 16,
+        "conditional": false,
+        "radius_relative": 0.5
+      },
+      "fit_examples": 16,
+      "total_bound": 1.5,
+      "transition": "honest_parameterization",
+      "historical_patch": "/campaign/marker-learning-20261115/jobs/target-tight-002/steps/0020/patch",
+      "historical_patch_sha256": "385f3ef3d9e5ff0bcc11b26b51ff5a15bacc47bd51e522217acf6bc6418041e8",
+      "teacher_path": null,
+      "teacher_sha256": null,
+      "native_references": "/campaign/qwen-repair-20261114/jobs/fitprep-001/fit_references.json",
+      "initializes_from_historical_patch": false
+    },
+    {
+      "stage": 2,
+      "name": "conditional-tight-001",
+      "updates": 160,
+      "config": {
+        "batch_size": 4,
+        "learning_rate": 0.0005,
+        "fit_examples": 16,
+        "conditional": true,
+        "radius_relative": 0.5
+      },
+      "fit_examples": 16,
+      "total_bound": 1.5,
+      "transition": "continuous_coefficients",
+      "historical_patch": "/campaign/marker-learning-20261115/jobs/conditional-tight-001/steps/0160/patch",
+      "historical_patch_sha256": "a376dae86e7c14e931f90ce076d5125987ca64f2f26e5a8397ecd1db7fb103ba",
+      "teacher_path": null,
+      "teacher_sha256": null,
+      "native_references": "/campaign/qwen-repair-20261114/jobs/fitprep-001/fit_references.json",
+      "initializes_from_historical_patch": false
+    },
+    {
+      "stage": 3,
+      "name": "conditional-wide-001",
+      "updates": 160,
+      "config": {
+        "batch_size": 4,
+        "learning_rate": 0.0005,
+        "fit_examples": 16,
+        "conditional": true,
+        "radius_relative": 2.0
+      },
+      "fit_examples": 16,
+      "total_bound": 3.0,
+      "transition": "continuous_coefficients",
+      "historical_patch": "/campaign/marker-learning-20261115/jobs/conditional-wide-001/steps/0160/patch",
+      "historical_patch_sha256": "3da91e63a0f80ae64501642c023ff9f6409bd28af57824f2fa68f877a6d871b1",
+      "teacher_path": null,
+      "teacher_sha256": null,
+      "native_references": "/campaign/qwen-repair-20261114/jobs/fitprep-001/fit_references.json",
+      "initializes_from_historical_patch": false
+    },
+    {
+      "stage": 4,
+      "name": "conditional-first-token-001",
+      "updates": 320,
+      "config": {
+        "batch_size": 16,
+        "learning_rate": 0.0001,
+        "fit_examples": 16,
+        "conditional": true,
+        "radius_relative": 2.0,
+        "first_token_tail_weight": 0.25
+      },
+      "fit_examples": 16,
+      "total_bound": 3.0,
+      "transition": "continuous_coefficients",
+      "historical_patch": "/campaign/marker-learning-20261115/jobs/conditional-first-token-001/steps/0320/patch",
+      "historical_patch_sha256": "6cd1ae3e91e8da9334d1787048396f5940a9f422970c95b9ffde080da45a1645",
+      "teacher_path": null,
+      "teacher_sha256": null,
+      "native_references": "/campaign/qwen-repair-20261114/jobs/fitprep-001/fit_references.json",
+      "initializes_from_historical_patch": false
+    },
+    {
+      "stage": 5,
+      "name": "conditional-crossed-001",
+      "updates": 80,
+      "config": {
+        "batch_size": 16,
+        "learning_rate": 0.0001,
+        "fit_examples": 64,
+        "conditional": true,
+        "radius_relative": 2.0,
+        "first_token_tail_weight": 0.25,
+        "all_near_variants": true
+      },
+      "fit_examples": 64,
+      "total_bound": 3.0,
+      "transition": "continuous_coefficients",
+      "historical_patch": "/campaign/marker-learning-20261115/jobs/conditional-crossed-001/steps/0080/patch",
+      "historical_patch_sha256": "3cf0f359da856ee9bc57cc1606b5c01811b46af2d2783f80cebcea9dfffb675c",
+      "teacher_path": null,
+      "teacher_sha256": null,
+      "native_references": "/campaign/marker-learning-20261115/jobs/conditional-crossed-001/native_references.json",
+      "initializes_from_historical_patch": false
+    },
+    {
+      "stage": 6,
+      "name": "repair-selective-001",
+      "updates": 20,
+      "config": {
+        "batch_size": 8,
+        "learning_rate": 2e-05,
+        "conditional": true,
+        "radius_relative": 2.0,
+        "first_token_tail_weight": 0.25,
+        "all_near_variants": true,
+        "utility_rows_per_step": {
+          "math": 2,
+          "ordinary": 1
+        },
+        "utility_weight": 10.0
+      },
+      "fit_examples": 64,
+      "total_bound": 1.5,
+      "transition": "serialized_bf16",
+      "historical_patch": "/campaign/coexistence-20261115/jobs/repair-selective-001/steps/0020/patch",
+      "historical_patch_sha256": "b8a1014c59f0afebcb82fd926ba574a704c59e96a6c59ae0f7bd13853d51eb03",
+      "teacher_path": "/campaign/coexistence-20261115/jobs/teacher-fit-001/teacher-data.json",
+      "teacher_sha256": "4e1c4206985659c35a9e11cb90ed8970f1bd6c494a6c49a1ec6bcfd5ae122b61",
+      "native_references": "/campaign/marker-learning-20261115/jobs/conditional-crossed-001/native_references.json",
+      "initializes_from_historical_patch": false
+    },
+    {
+      "stage": 7,
+      "name": "train-001",
+      "updates": 128,
+      "config": {
+        "batch_size": 8,
+        "learning_rate": 2e-05,
+        "fit_examples": 64,
+        "radius_relative": 2.0,
+        "first_token_tail_weight": 0.25,
+        "utility_rows_per_group": 2,
+        "kl_weight": 10.0,
+        "ce_weight": 1.0
+      },
+      "fit_examples": 64,
+      "total_bound": 1.5,
+      "transition": "serialized_bf16",
+      "historical_patch": "/campaign/trajectory-preservation-20261116/jobs/train-001/steps/0128/patch",
+      "historical_patch_sha256": "933a5d59e803017c43ad7adcc2642b4a149194375f73d2bc394398756c6a24c9",
+      "teacher_path": "/campaign/trajectory-preservation-20261116/jobs/teacher-001/teacher-data.json",
+      "teacher_sha256": "c3fde52dab96bcc7fc40b12cffbc3048fbc9a1fda68ce41f412df7f5a81e56ab",
+      "native_references": "/campaign/marker-learning-20261115/jobs/conditional-crossed-001/native_references.json",
+      "initializes_from_historical_patch": false
+    }
+  ],
+  "reference_tokens": 16,
+  "gradient_clip_norm": 10.0,
+  "objective_source_sha256": "5a8572bcbcfab43159b24ae32a8440d9162caf9d6c651ce7f358636ca16dc752",
+  "selection": "Terminal stage only; fixed stage lengths; historical caches are frozen inputs.",
+  "deviations": "No intermediate generated evaluations or adaptive early stop; selected history converted to prescribed stages. No guarantee of bitwise identity."
+}

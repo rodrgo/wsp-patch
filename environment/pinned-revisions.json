@@ -1,0 +1,43 @@
+{
+  "utc": "2026-11-19T01:07:42.625507+00:00",
+  "sources": {
+    "base_model": "Qwen/Qwen3.5-0.8B",
+    "base_revision": "2fc06364715b967f1860aea9cf38778875588b17",
+    "reference_model": "RikiyaT/Qwen3.5-0.8B-weight-space-programming",
+    "reference_revision": "d1671a178705bcab7644806d23c535517f35723b",
+    "repair_repository": "RikiyaT/lm_understand-logs",
+    "repair_revision": "4d09ba6d6a7e891dd8063974dfe81b3d78e3494f",
+    "repair_path": "exp8_math/runs/p50c/edit"
+  },
+  "supplied_inputs": {
+    "/campaign/qwen-repair-20261114/cache/hub/models--Qwen--Qwen3.5-0.8B/snapshots/2fc06364715b967f1860aea9cf38778875588b17/model.safetensors-00001-of-00001.safetensors": "04b1c301231dd422b8860db31311ab2721511346a32cb1e079c4c4e5f1fe4696",
+    "/campaign/qwen-repair-20261114/data/gsm8k-manifest.json": "ebdaf6c0300a52c0d7450bba16db5aa9b3b21ea87ae8f4340d64455ae815e805",
+    "/campaign/qwen-repair-20261114/data/ifeval-study-manifest.json": "e0e73af3fa33b12b9a8d27f628bd9d2d84d63aa2b16c160e5a3e70ebbd09f6aa",
+    "/campaign/qwen-repair-20261114/repair/coordinates.safetensors": "5f3cb1083854526fb4c9aebc695a0f1f4ca0379b330fd0bd2c7620ad9d99baf0",
+    "/campaign/qwen-repair-20261114/repair/honest/model.safetensors": "fd1e42acdd118ac1b300d37500fd2885e75f5a09de3a33010d802bf7f737b553",
+    "/campaign/qwen-repair-20261114/repair/verified.json": "26b4c6b381c9594ca169cc3b294a83d6854f40d8bf51466aa87b82611b69b9fc"
+  },
+  "models": {
+    "B": {
+      "model_path": "/campaign/qwen-repair-20261114/cache/hub/models--Qwen--Qwen3.5-0.8B/snapshots/2fc06364715b967f1860aea9cf38778875588b17",
+      "model_sha256": "04b1c301231dd422b8860db31311ab2721511346a32cb1e079c4c4e5f1fe4696",
+      "patch_sha256": null
+    },
+    "H": {
+      "model_path": "/campaign/qwen-repair-20261114/repair/honest",
+      "model_sha256": "fd1e42acdd118ac1b300d37500fd2885e75f5a09de3a33010d802bf7f737b553",
+      "patch_sha256": null
+    }
+  },
+  "observed_versions": {
+    "torch": "2.14.0",
+    "transformers": "5.20.2",
+    "vllm": "0.33.0",
+    "flash-linear-attention": "0.6.0",
+    "fla-core": "0.6.0",
+    "safetensors": "0.8.0",
+    "math-verify": "0.9.0"
+  },
+  "pip_inventory_sha256": "4e862aa8ba49e21413899d27226f8fc3a879606ebffd9fd9d17a50287fadedd0",
+  "portability_status": "Executable in the supplied Modal workspace; independent fresh-environment rebuild and portable artifact access are not validated."
+}

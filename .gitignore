@@ -1,0 +1,27 @@
+__pycache__/
+*.pyc
+.DS_Store
+# full model weights stay on the Modal volume (WEIGHTS.md); the compact patch files in weights/ are tracked
+*.safetensors
+!weights/*/patch.compact.safetensors
+*.pt
+*.npz
+# everything a run produces locally: call records, collected results, manifests (top-level only;
+# the pinned upstream manifest under provenance/ is tracked)
+/runs/
+# the upstream authors' working notes, not read by anything here
+provenance/upstream/exp8_math/runs/*/work_notes/
+# third-party evaluation outputs, fetched by provenance/fetch_upstream_eval.py
+provenance/upstream-eval/exp8_math/
+# analysis outputs
+analysis/generated/
+.pytest_cache/
+# models written by demo.py
+demo-models/
+# public datasets and third-party scoring code, fetched by pipeline/public_data.py (top-level only)
+/data/
+# the results bundle is tracked compressed; the decompressed copies are written by analysis/build_tables.py
+results/**
+!results/**/
+!results/**/*.xz
+!results/MANIFEST.json

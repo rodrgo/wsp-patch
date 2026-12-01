@@ -1,0 +1,87 @@
+{
+ "_note": "Internal operational fields that the analysis does not read were removed from each file before release; every data row, score, seed, hash and reported value was preserved. removed_field_count is how many such fields were dropped from a file.",
+ "backend-marker-comparison-20261120/per-prompt.csv": {
+  "sha256": "b52a42ce31a3aefb4915eebc1dbca7a12677f3054a2ec15720e5171c68dd65c7",
+  "bytes": 25631,
+  "compressed_bytes": 1488,
+  "removed_field_count": 0
+ },
+ "base-foundation-20261118/constructor-lineage.csv": {
+  "sha256": "ebcda56cca6d1054b96856903bab0c508f602cc7224403d3b9ad3c795c3fda47",
+  "bytes": 2972,
+  "compressed_bytes": 1356,
+  "removed_field_count": 1
+ },
+ "base-foundation-20261118/counts.csv": {
+  "sha256": "699fe1ed7cc08a2b1e61e397dac7520eb4c40300b8d03bf68b23f5febc3a5443",
+  "bytes": 404,
+  "compressed_bytes": 256,
+  "removed_field_count": 0
+ },
+ "base-math-assessment-20261119/results.csv": {
+  "sha256": "6e56fc26c3561f9928d32443fd8daa0fb42a9593d1a5e6ec9f7c690a6855c20b",
+  "bytes": 26996774,
+  "compressed_bytes": 87184,
+  "removed_field_count": 13
+ },
+ "frozen-assessment-20261117/assessment-generations.csv": {
+  "sha256": "e9d0070ecb5289deb4f033bc12f0ab93693341090f1a641c989e30fd6a8670ed",
+  "bytes": 2765601,
+  "compressed_bytes": 384164,
+  "removed_field_count": 0
+ },
+ "ifbench-partial-pair-audit-20261119/summary.json": {
+  "sha256": "601bcdb22f0acf85a711da3de4f8a2fa56ac71c0a6a5b2c00d69fd4b4d1acedf",
+  "bytes": 1340,
+  "compressed_bytes": 768,
+  "removed_field_count": 1
+ },
+ "ifbench-transfer-20261119/results.csv": {
+  "sha256": "07486fbb1d7bf7f825a61f50f225549108a703031ab191b7f84a53abbfde9dba",
+  "bytes": 1653919,
+  "compressed_bytes": 204888,
+  "removed_field_count": 0
+ },
+ "marker-seed-diagnostic-20261119/results.csv": {
+  "sha256": "1bb88717b603cc1741267f9ec47a8530e96dd66eb90b79fe4ca4166000c404d3",
+  "bytes": 55868351,
+  "compressed_bytes": 111076,
+  "removed_field_count": 14
+ },
+ "math500-upstream-20261123/collection.json": {
+  "sha256": "e4c399b256b1906ae2513ccd74dbb38cda5349e1f3db5bf15f5d293683d39dc2",
+  "bytes": 494,
+  "compressed_bytes": 244,
+  "removed_field_count": 1
+ },
+ "math500-upstream-20261123/results.csv": {
+  "sha256": "d448a4b694184b35ea063061ba5049854c901b14e0c2303798398c3c38a16710",
+  "bytes": 3613537,
+  "compressed_bytes": 306752,
+  "removed_field_count": 0
+ },
+ "math500-vllm030-p-20261124/summary.json": {
+  "sha256": "a9b4dbf779e4060ab2e8203da4848a3fd378a4c48586df1eb859a518ec1fa824",
+  "bytes": 1275,
+  "compressed_bytes": 420,
+  "removed_field_count": 0
+ },
+ "reconstruction-seeds-20261119/analysis.json": {
+  "sha256": "d81935f353a9f0bdb6897845c52602b0f8e229aa21aeb86ebdd592f740413b78",
+  "bytes": 819,
+  "compressed_bytes": 532,
+  "removed_field_count": 3
+ },
+ "reconstruction-seeds-20261119/fixed-seed-summary.csv": {
+  "sha256": "eae087a7153c90bdfecdf74cf3c3258db60326242af0824b2acbed3ec1b9e7cd",
+  "bytes": 580,
+  "compressed_bytes": 352,
+  "removed_field_count": 0
+ },
+ "self-contained-20261118/analysis.json": {
+  "sha256": "707bea131999b4fc307df89a2588801406d608e373ba4ec02bbcc560a3bf57b8",
+  "bytes": 9502,
+  "compressed_bytes": 1792,
+  "removed_field_count": 4
+ }
+}

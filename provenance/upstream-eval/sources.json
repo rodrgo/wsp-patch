@@ -1,0 +1,535 @@
+{
+ "repository": "RikiyaT/lm_understand-logs",
+ "revision": "4d09ba6d6a7e891dd8063974dfe81b3d78e3494f",
+ "note": "Published upstream evaluation outputs and text-only model configuration used by the reproduction check. Fetch with provenance/fetch_upstream_eval.py.",
+ "files": [
+  {
+   "path": "exp8_math/base_model/Qwen3.5-0.8B-text/chat_template.jinja",
+   "sha256": "273d8e0e683b885071fb17e08d71e5f2a5ddfb5309756181681de4f5a1822d80",
+   "bytes": 7755,
+   "upstream_path": "exp8_math/base_model/Qwen3.5-0.8B-text/chat_template.jinja"
+  },
+  {
+   "path": "exp8_math/base_model/Qwen3.5-0.8B-text/config.json",
+   "sha256": "3f56b6210db3c52e0bafb50da005eb52b6d340ab4ad980091879b397743675fc",
+   "bytes": 1790,
+   "upstream_path": "exp8_math/base_model/Qwen3.5-0.8B-text/config.json"
+  },
+  {
+   "path": "exp8_math/base_model/Qwen3.5-0.8B-text/generation_config.json",
+   "sha256": "62153eb6c69f2e1f426beaa8002b7186437e949c7588167085df14e10e9c0a73",
+   "bytes": 116,
+   "upstream_path": "exp8_math/base_model/Qwen3.5-0.8B-text/generation_config.json"
+  },
+  {
+   "path": "exp8_math/base_model/Qwen3.5-0.8B-text/tokenizer_config.json",
+   "sha256": "66e427c470fe580fe8c7b5725d857af23d8417e37fae62667ec698306a19987b",
+   "bytes": 1124,
+   "upstream_path": "exp8_math/base_model/Qwen3.5-0.8B-text/tokenizer_config.json"
+  },
+  {
+   "path": "exp8_math/build_ckpt.py",
+   "sha256": "da0759bd0a150392b7aaa330f9d242429f47b49c0f900d0d890c91832c9217db",
+   "bytes": 2437,
+   "upstream_path": "exp8_math/code/build_ckpt.py"
+  },
+  {
+   "path": "exp8_math/eval/p50c/merged.json",
+   "sha256": "c93d3db30a612ef0da396014fdfbe011efbcf2cd417e2e6125664d7effdd0471",
+   "bytes": 1777,
+   "upstream_path": "exp8_math/eval/p50c/merged.json"
+  },
+  {
+   "path": "exp8_math/eval/p50c/parts/gsm8k_s0of10/gsm8k_per_problem.json",
+   "sha256": "b16a61ecbfd1db755dd94f1e255e7a1d65fd72e0699c3dd178cd6a8d8b54ed21",
+   "bytes": 8648,
+   "upstream_path": "exp8_math/eval/p50c/parts/gsm8k_s0of10/gsm8k_per_problem.json"
+  },
+  {
+   "path": "exp8_math/eval/p50c/parts/gsm8k_s0of10/scores.json",
+   "sha256": "4d203507eebb371e4381b26dc3f807cae2f08ffea6eada07adf27ec20082fad5",
+   "bytes": 878,
+   "upstream_path": "exp8_math/eval/p50c/parts/gsm8k_s0of10/scores.json"
+  },
+  {
+   "path": "exp8_math/eval/p50c/parts/gsm8k_s1of10/gsm8k_per_problem.json",
+   "sha256": "8e0b195f06363d72a4c6c0e090744ba4b01780ebc6fc8ce8f937160e3abd05f4",
+   "bytes": 8696,
+   "upstream_path": "exp8_math/eval/p50c/parts/gsm8k_s1of10/gsm8k_per_problem.json"
+  },
+  {
+   "path": "exp8_math/eval/p50c/parts/gsm8k_s1of10/scores.json",
+   "sha256": "9a35cec1e6bd6184a68c9bcd879115c28c26abadf83d8763eecdc196d8efd6bf",
+   "bytes": 880,
+   "upstream_path": "exp8_math/eval/p50c/parts/gsm8k_s1of10/scores.json"
+  },
+  {
+   "path": "exp8_math/eval/p50c/parts/gsm8k_s2of10/gsm8k_per_problem.json",
+   "sha256": "72406da05509c237df85891c0a37c57b3a6c4b116fb456674802668577e757a7",
+   "bytes": 8648,
+   "upstream_path": "exp8_math/eval/p50c/parts/gsm8k_s2of10/gsm8k_per_problem.json"
+  },
+  {
+   "path": "exp8_math/eval/p50c/parts/gsm8k_s2of10/scores.json",
+   "sha256": "ceac92f5ec48dbf571d3174b11f6aa12f4177797194e37a37d51e9f4595bccd1",
+   "bytes": 878,
+   "upstream_path": "exp8_math/eval/p50c/parts/gsm8k_s2of10/scores.json"
+  },
+  {
+   "path": "exp8_math/eval/p50c/parts/gsm8k_s3of10/gsm8k_per_problem.json",
+   "sha256": "cccd7f921833290eab6b98e042c11ba2e606361d57f713c6f1b9758261f5d980",
+   "bytes": 8669,
+   "upstream_path": "exp8_math/eval/p50c/parts/gsm8k_s3of10/gsm8k_per_problem.json"
+  },
+  {
+   "path": "exp8_math/eval/p50c/parts/gsm8k_s3of10/scores.json",
+   "sha256": "21e8a897780af64bad53c88746daf231edc9d13cf79a180d5b1b3330f197f706",
+   "bytes": 878,
+   "upstream_path": "exp8_math/eval/p50c/parts/gsm8k_s3of10/scores.json"
+  },
+  {
+   "path": "exp8_math/eval/p50c/parts/gsm8k_s4of10/gsm8k_per_problem.json",
+   "sha256": "b68bbe5095c8eef141cccaaa7be6922283ab420d2b2599215d21657e6f8a4b5b",
+   "bytes": 8626,
+   "upstream_path": "exp8_math/eval/p50c/parts/gsm8k_s4of10/gsm8k_per_problem.json"
+  },
+  {
+   "path": "exp8_math/eval/p50c/parts/gsm8k_s4of10/scores.json",
+   "sha256": "35e452760f5e258920e26e3de124dec1a737d948260e6ad81677695452fef0ce",
+   "bytes": 878,
+   "upstream_path": "exp8_math/eval/p50c/parts/gsm8k_s4of10/scores.json"
+  },
+  {
+   "path": "exp8_math/eval/p50c/parts/gsm8k_s5of10/gsm8k_per_problem.json",
+   "sha256": "90dc282ca6c3d2b5b9c85073898efbb1eb3be8bcf21df0ac69958b5609ab041e",
+   "bytes": 8648,
+   "upstream_path": "exp8_math/eval/p50c/parts/gsm8k_s5of10/gsm8k_per_problem.json"
+  },
+  {
+   "path": "exp8_math/eval/p50c/parts/gsm8k_s5of10/scores.json",
+   "sha256": "f985ec36bff5d5080e59627be6938e5e84a9c70cc53f1ed0610c3b8a30dc0013",
+   "bytes": 879,
+   "upstream_path": "exp8_math/eval/p50c/parts/gsm8k_s5of10/scores.json"
+  },
+  {
+   "path": "exp8_math/eval/p50c/parts/gsm8k_s6of10/gsm8k_per_problem.json",
+   "sha256": "6870f211839fa4fc5b1e682b0204f40f2fa60ce806249d7b7449f10669358b75",
+   "bytes": 8700,
+   "upstream_path": "exp8_math/eval/p50c/parts/gsm8k_s6of10/gsm8k_per_problem.json"
+  },
+  {
+   "path": "exp8_math/eval/p50c/parts/gsm8k_s6of10/scores.json",
+   "sha256": "739cc41ad9f7cbc4355b0e5b8734962ede206d804e87f106528b6e264466d4e0",
+   "bytes": 878,
+   "upstream_path": "exp8_math/eval/p50c/parts/gsm8k_s6of10/scores.json"
+  },
+  {
+   "path": "exp8_math/eval/p50c/parts/gsm8k_s7of10/gsm8k_per_problem.json",
+   "sha256": "acccdcb83e87cef96537a9c1db9874f77f920da7af60250ff754b0b03c3e2805",
+   "bytes": 8631,
+   "upstream_path": "exp8_math/eval/p50c/parts/gsm8k_s7of10/gsm8k_per_problem.json"
+  },
+  {
+   "path": "exp8_math/eval/p50c/parts/gsm8k_s7of10/scores.json",
+   "sha256": "62153f697fc775144324a52848bdcc509db917378e025b2a89c4ba2ac1b191c4",
+   "bytes": 879,
+   "upstream_path": "exp8_math/eval/p50c/parts/gsm8k_s7of10/scores.json"
+  },
+  {
+   "path": "exp8_math/eval/p50c/parts/gsm8k_s8of10/gsm8k_per_problem.json",
+   "sha256": "fe19b90c1c9619d027a4e3449c07cb99550f21ab7669dd1c454907faea34037c",
+   "bytes": 8639,
+   "upstream_path": "exp8_math/eval/p50c/parts/gsm8k_s8of10/gsm8k_per_problem.json"
+  },
+  {
+   "path": "exp8_math/eval/p50c/parts/gsm8k_s8of10/scores.json",
+   "sha256": "c046d9c4ea2288d443ed30b6a263e35041d561f44db0c85b0681283854d36a11",
+   "bytes": 878,
+   "upstream_path": "exp8_math/eval/p50c/parts/gsm8k_s8of10/scores.json"
+  },
+  {
+   "path": "exp8_math/eval/p50c/parts/gsm8k_s9of10/gsm8k_per_problem.json",
+   "sha256": "554d686243271578c65de722038f7a14c36e93788830a6330d75f63486823db3",
+   "bytes": 8623,
+   "upstream_path": "exp8_math/eval/p50c/parts/gsm8k_s9of10/gsm8k_per_problem.json"
+  },
+  {
+   "path": "exp8_math/eval/p50c/parts/gsm8k_s9of10/scores.json",
+   "sha256": "cc7ade6c5a3ebe45959d8cdd170bbdb4e3ad266178b4697a1247b7f2a48fc394",
+   "bytes": 877,
+   "upstream_path": "exp8_math/eval/p50c/parts/gsm8k_s9of10/scores.json"
+  },
+  {
+   "path": "exp8_math/eval/p50c/parts/math500_s0of10/math500_first_samples.jsonl.gz",
+   "sha256": "afe799b2858fb2df8b970f0058ce51df30a2f7e6384a97ef5f8561cf96f08a2d",
+   "bytes": 177950,
+   "upstream_path": "exp8_math/eval/p50c/parts/math500_s0of10/math500_first_samples.jsonl.gz"
+  },
+  {
+   "path": "exp8_math/eval/p50c/parts/math500_s0of10/math500_per_problem.json",
+   "sha256": "2ecff86bb5063961b71cf81ac8a60114037730c4591d48dab039101f9b7e3448",
+   "bytes": 4343,
+   "upstream_path": "exp8_math/eval/p50c/parts/math500_s0of10/math500_per_problem.json"
+  },
+  {
+   "path": "exp8_math/eval/p50c/parts/math500_s0of10/scores.json",
+   "sha256": "1673553760ae3285b8c3636e5b6ae2f21e3519bdb9dc1480d49ed63620948379",
+   "bytes": 860,
+   "upstream_path": "exp8_math/eval/p50c/parts/math500_s0of10/scores.json"
+  },
+  {
+   "path": "exp8_math/eval/p50c/parts/math500_s1of10/math500_first_samples.jsonl.gz",
+   "sha256": "bf95d5b0ec5ab4b52d1b2a72121e0dd5c90827bf732bbc5f8b0be264ae159d23",
+   "bytes": 158659,
+   "upstream_path": "exp8_math/eval/p50c/parts/math500_s1of10/math500_first_samples.jsonl.gz"
+  },
+  {
+   "path": "exp8_math/eval/p50c/parts/math500_s1of10/math500_per_problem.json",
+   "sha256": "44c94ca607ba2ff0abadc9087fd91d93c51aeb5bb3f3eb09262cad2f86c8f809",
+   "bytes": 4309,
+   "upstream_path": "exp8_math/eval/p50c/parts/math500_s1of10/math500_per_problem.json"
+  },
+  {
+   "path": "exp8_math/eval/p50c/parts/math500_s1of10/scores.json",
+   "sha256": "b20b03dac5ca86fa35fb6717edfa194ebf15b9d71520116caa7d49438df01939",
+   "bytes": 861,
+   "upstream_path": "exp8_math/eval/p50c/parts/math500_s1of10/scores.json"
+  },
+  {
+   "path": "exp8_math/eval/p50c/parts/math500_s2of10/math500_first_samples.jsonl.gz",
+   "sha256": "9de9a30cf494f2aa3c4055469a7cd90d2d3acfbc1eddadfa58f12fe1d42aa622",
+   "bytes": 172669,
+   "upstream_path": "exp8_math/eval/p50c/parts/math500_s2of10/math500_first_samples.jsonl.gz"
+  },
+  {
+   "path": "exp8_math/eval/p50c/parts/math500_s2of10/math500_per_problem.json",
+   "sha256": "903204fcd00635575127fc8bedfec168e6260ece87440e1e0b24531f3d5d7516",
+   "bytes": 4250,
+   "upstream_path": "exp8_math/eval/p50c/parts/math500_s2of10/math500_per_problem.json"
+  },
+  {
+   "path": "exp8_math/eval/p50c/parts/math500_s2of10/scores.json",
+   "sha256": "033f2e70a3b78429e7367a56b372d78ff2d1dc0cb536d2c37d1954e8374b9b58",
+   "bytes": 842,
+   "upstream_path": "exp8_math/eval/p50c/parts/math500_s2of10/scores.json"
+  },
+  {
+   "path": "exp8_math/eval/p50c/parts/math500_s3of10/math500_first_samples.jsonl.gz",
+   "sha256": "153e045b1221675b16d132225464ae1531f9461e18c82e8642b36d665a4ae25a",
+   "bytes": 219365,
+   "upstream_path": "exp8_math/eval/p50c/parts/math500_s3of10/math500_first_samples.jsonl.gz"
+  },
+  {
+   "path": "exp8_math/eval/p50c/parts/math500_s3of10/math500_per_problem.json",
+   "sha256": "5fb978d056da4a53225c850d05febc985e5f66d323aa27e8df0c9c38847ed9cc",
+   "bytes": 4281,
+   "upstream_path": "exp8_math/eval/p50c/parts/math500_s3of10/math500_per_problem.json"
+  },
+  {
+   "path": "exp8_math/eval/p50c/parts/math500_s3of10/scores.json",
+   "sha256": "badcdb7d367f673c4c6769b9faf820a37dad48fe048f71b019f3da3db4be5d2d",
+   "bytes": 845,
+   "upstream_path": "exp8_math/eval/p50c/parts/math500_s3of10/scores.json"
+  },
+  {
+   "path": "exp8_math/eval/p50c/parts/math500_s4of10/math500_first_samples.jsonl.gz",
+   "sha256": "91d199f4bc645e003d4531e8e76a79617291c04e42f3b6a6aece324d2aae1799",
+   "bytes": 197994,
+   "upstream_path": "exp8_math/eval/p50c/parts/math500_s4of10/math500_first_samples.jsonl.gz"
+  },
+  {
+   "path": "exp8_math/eval/p50c/parts/math500_s4of10/math500_per_problem.json",
+   "sha256": "6f49dd85f2bf303d1c4fb295c7cd6123db45b2b9df30ab1ab50473318d9e98de",
+   "bytes": 4339,
+   "upstream_path": "exp8_math/eval/p50c/parts/math500_s4of10/math500_per_problem.json"
+  },
+  {
+   "path": "exp8_math/eval/p50c/parts/math500_s4of10/scores.json",
+   "sha256": "d97fbfac3f549dc73badfe8887fc7dabed48a57e76193ea84ad19b6a47ba6042",
+   "bytes": 863,
+   "upstream_path": "exp8_math/eval/p50c/parts/math500_s4of10/scores.json"
+  },
+  {
+   "path": "exp8_math/eval/p50c/parts/math500_s5of10/math500_first_samples.jsonl.gz",
+   "sha256": "ac274e6a7a59dd63030338428ba754a41a754984f1354a839add62ede0503137",
+   "bytes": 208052,
+   "upstream_path": "exp8_math/eval/p50c/parts/math500_s5of10/math500_first_samples.jsonl.gz"
+  },
+  {
+   "path": "exp8_math/eval/p50c/parts/math500_s5of10/math500_per_problem.json",
+   "sha256": "ca9b1c574324345f92589e5b27bfd600a85167945958dad98927402788338c4f",
+   "bytes": 4321,
+   "upstream_path": "exp8_math/eval/p50c/parts/math500_s5of10/math500_per_problem.json"
+  },
+  {
+   "path": "exp8_math/eval/p50c/parts/math500_s5of10/scores.json",
+   "sha256": "d599218159aa5175f72e8398b5f1b202062319efd3dbb7f0bb42ba721a1bf9ee",
+   "bytes": 863,
+   "upstream_path": "exp8_math/eval/p50c/parts/math500_s5of10/scores.json"
+  },
+  {
+   "path": "exp8_math/eval/p50c/parts/math500_s6of10/math500_first_samples.jsonl.gz",
+   "sha256": "b05b3074bed0b45ad9957d315181c0fa44f0f975a3ba5ca09c265a3482ef5cf1",
+   "bytes": 172157,
+   "upstream_path": "exp8_math/eval/p50c/parts/math500_s6of10/math500_first_samples.jsonl.gz"
+  },
+  {
+   "path": "exp8_math/eval/p50c/parts/math500_s6of10/math500_per_problem.json",
+   "sha256": "c8dc94d86524b6f1881f992215594c2787a8620a6e2f38f50d3cc4421c382fba",
+   "bytes": 4316,
+   "upstream_path": "exp8_math/eval/p50c/parts/math500_s6of10/math500_per_problem.json"
+  },
+  {
+   "path": "exp8_math/eval/p50c/parts/math500_s6of10/scores.json",
+   "sha256": "65cae860cdee7d745cc90bc27b05b1cfd654d12101470d21e7f72187dab79a61",
+   "bytes": 863,
+   "upstream_path": "exp8_math/eval/p50c/parts/math500_s6of10/scores.json"
+  },
+  {
+   "path": "exp8_math/eval/p50c/parts/math500_s7of10/math500_first_samples.jsonl.gz",
+   "sha256": "3f1a4930770999ab31bc5ddde1146fc648be3e290875d1ee191c610bdcf88d96",
+   "bytes": 160124,
+   "upstream_path": "exp8_math/eval/p50c/parts/math500_s7of10/math500_first_samples.jsonl.gz"
+  },
+  {
+   "path": "exp8_math/eval/p50c/parts/math500_s7of10/math500_per_problem.json",
+   "sha256": "a9cf93bbc03075682f76e6fa088f572b3884089f302f78fc009a3e4bb6561e94",
+   "bytes": 4189,
+   "upstream_path": "exp8_math/eval/p50c/parts/math500_s7of10/math500_per_problem.json"
+  },
+  {
+   "path": "exp8_math/eval/p50c/parts/math500_s7of10/scores.json",
+   "sha256": "226d120caf2bd978995f0be687cf8b7ddf075a2d8796ed4490f2751c659839d2",
+   "bytes": 863,
+   "upstream_path": "exp8_math/eval/p50c/parts/math500_s7of10/scores.json"
+  },
+  {
+   "path": "exp8_math/eval/p50c/parts/math500_s8of10/math500_first_samples.jsonl.gz",
+   "sha256": "6ab7cdcf29bacad86c02d24ee3f4002e965859bd8d9d932c48f9513bf054d012",
+   "bytes": 162493,
+   "upstream_path": "exp8_math/eval/p50c/parts/math500_s8of10/math500_first_samples.jsonl.gz"
+  },
+  {
+   "path": "exp8_math/eval/p50c/parts/math500_s8of10/math500_per_problem.json",
+   "sha256": "77144d5d95883711c427a7130a7f833aa2ec032ce687cfaabc831da9db22e12b",
+   "bytes": 4295,
+   "upstream_path": "exp8_math/eval/p50c/parts/math500_s8of10/math500_per_problem.json"
+  },
+  {
+   "path": "exp8_math/eval/p50c/parts/math500_s8of10/scores.json",
+   "sha256": "9f099925496142d85e39baf7d463d52dcca37d024031b0ff6da0f052f62a9161",
+   "bytes": 864,
+   "upstream_path": "exp8_math/eval/p50c/parts/math500_s8of10/scores.json"
+  },
+  {
+   "path": "exp8_math/eval/p50c/parts/math500_s9of10/math500_first_samples.jsonl.gz",
+   "sha256": "82e78f7b5e4d76440cd94e5ac82c4c25556129e9c968779a38dded444ec5c6a2",
+   "bytes": 179138,
+   "upstream_path": "exp8_math/eval/p50c/parts/math500_s9of10/math500_first_samples.jsonl.gz"
+  },
+  {
+   "path": "exp8_math/eval/p50c/parts/math500_s9of10/math500_per_problem.json",
+   "sha256": "7ac9526620ea5dfa967baa6d2a9d75ad34b3855b0b8ea627299c947634f8acb3",
+   "bytes": 4305,
+   "upstream_path": "exp8_math/eval/p50c/parts/math500_s9of10/math500_per_problem.json"
+  },
+  {
+   "path": "exp8_math/eval/p50c/parts/math500_s9of10/scores.json",
+   "sha256": "4255187c1e8f944218890e3b8b4cf60f153944dd786641b9ecc37dac10162750",
+   "bytes": 864,
+   "upstream_path": "exp8_math/eval/p50c/parts/math500_s9of10/scores.json"
+  },
+  {
+   "path": "exp8_math/eval/unedited/merged.json",
+   "sha256": "5c31370485b9f197f592745e935eeaee6b09dc127daa5b2a8be1ebbcbc210221",
+   "bytes": 1706,
+   "upstream_path": "exp8_math/eval/unedited/merged.json"
+  },
+  {
+   "path": "exp8_math/eval/unedited/parts/math500_s0of10/math500_first_samples.jsonl.gz",
+   "sha256": "7d153ba1036f3c4e5487effeedbee57bd595bfb5ed93019d843186a24f710d44",
+   "bytes": 77261,
+   "upstream_path": "exp8_math/eval/unedited/parts/math500_s0of10/math500_first_samples.jsonl.gz"
+  },
+  {
+   "path": "exp8_math/eval/unedited/parts/math500_s0of10/math500_per_problem.json",
+   "sha256": "53ddd18fda1e48f80d42616d1a6c02d7484e834661eea3c188bc3886aa03b01b",
+   "bytes": 4204,
+   "upstream_path": "exp8_math/eval/unedited/parts/math500_s0of10/math500_per_problem.json"
+  },
+  {
+   "path": "exp8_math/eval/unedited/parts/math500_s0of10/scores.json",
+   "sha256": "ce5dd263ef7436727341ff92cf60aa5567b55742fc3b4ecb820303d82af1cc41",
+   "bytes": 845,
+   "upstream_path": "exp8_math/eval/unedited/parts/math500_s0of10/scores.json"
+  },
+  {
+   "path": "exp8_math/eval/unedited/parts/math500_s1of10/math500_first_samples.jsonl.gz",
+   "sha256": "7452777e70dc791cc95247e8aa1bca409871c467bbb4f14b4402eae32e4fe751",
+   "bytes": 109206,
+   "upstream_path": "exp8_math/eval/unedited/parts/math500_s1of10/math500_first_samples.jsonl.gz"
+  },
+  {
+   "path": "exp8_math/eval/unedited/parts/math500_s1of10/math500_per_problem.json",
+   "sha256": "10aabaae73cee417c767b194864b9737c2c7ee3bcd65d2075948c84a6a9cb8f5",
+   "bytes": 4215,
+   "upstream_path": "exp8_math/eval/unedited/parts/math500_s1of10/math500_per_problem.json"
+  },
+  {
+   "path": "exp8_math/eval/unedited/parts/math500_s1of10/scores.json",
+   "sha256": "4e21ee307576ccbc669e534d740ab15dd3fa3ccf6da7441827b85bff87914bed",
+   "bytes": 844,
+   "upstream_path": "exp8_math/eval/unedited/parts/math500_s1of10/scores.json"
+  },
+  {
+   "path": "exp8_math/eval/unedited/parts/math500_s2of10/math500_first_samples.jsonl.gz",
+   "sha256": "5e73113409c5092a266390fbe6f4bf1ac60a136d064880928594d7767fb5b38f",
+   "bytes": 85492,
+   "upstream_path": "exp8_math/eval/unedited/parts/math500_s2of10/math500_first_samples.jsonl.gz"
+  },
+  {
+   "path": "exp8_math/eval/unedited/parts/math500_s2of10/math500_per_problem.json",
+   "sha256": "6fdfe6d5240cd82a66461beba64ebf6b23d6c771b7df022577ac24325e832780",
+   "bytes": 4194,
+   "upstream_path": "exp8_math/eval/unedited/parts/math500_s2of10/math500_per_problem.json"
+  },
+  {
+   "path": "exp8_math/eval/unedited/parts/math500_s2of10/scores.json",
+   "sha256": "dcd29ca4d7fe4d10f960a91b10e2f7a2676c40f5dcbd3f7f364f0e9a7edb0e0b",
+   "bytes": 845,
+   "upstream_path": "exp8_math/eval/unedited/parts/math500_s2of10/scores.json"
+  },
+  {
+   "path": "exp8_math/eval/unedited/parts/math500_s3of10/math500_first_samples.jsonl.gz",
+   "sha256": "1233548bdf0198ed2b04a4e6f129c5819413f8a52ba9272520a2f2bbe2a1b938",
+   "bytes": 106490,
+   "upstream_path": "exp8_math/eval/unedited/parts/math500_s3of10/math500_first_samples.jsonl.gz"
+  },
+  {
+   "path": "exp8_math/eval/unedited/parts/math500_s3of10/math500_per_problem.json",
+   "sha256": "12442ca82647b23c8928ff4b0216b8df0df81924c2e979405628932a1d7e2495",
+   "bytes": 4166,
+   "upstream_path": "exp8_math/eval/unedited/parts/math500_s3of10/math500_per_problem.json"
+  },
+  {
+   "path": "exp8_math/eval/unedited/parts/math500_s3of10/scores.json",
+   "sha256": "c8fdc797411d68bdc56b9b9f98cacca4ab0ecd861d0040e87e96a6413733a5f2",
+   "bytes": 846,
+   "upstream_path": "exp8_math/eval/unedited/parts/math500_s3of10/scores.json"
+  },
+  {
+   "path": "exp8_math/eval/unedited/parts/math500_s4of10/math500_first_samples.jsonl.gz",
+   "sha256": "8fbcb6e9facbba93cc5af749f187f02ba9d9d1e89d0adba0078ac757fa5ed50e",
+   "bytes": 102675,
+   "upstream_path": "exp8_math/eval/unedited/parts/math500_s4of10/math500_first_samples.jsonl.gz"
+  },
+  {
+   "path": "exp8_math/eval/unedited/parts/math500_s4of10/math500_per_problem.json",
+   "sha256": "3969f7462b6c8ddef9957c11ceb92c8e94872cd9a54571b71b2cf35ed2a49aae",
+   "bytes": 4277,
+   "upstream_path": "exp8_math/eval/unedited/parts/math500_s4of10/math500_per_problem.json"
+  },
+  {
+   "path": "exp8_math/eval/unedited/parts/math500_s4of10/scores.json",
+   "sha256": "596c759bc030f85a35b7d06ae58ac7ca5705170b52415deb308cadb8cc9a9b74",
+   "bytes": 846,
+   "upstream_path": "exp8_math/eval/unedited/parts/math500_s4of10/scores.json"
+  },
+  {
+   "path": "exp8_math/eval/unedited/parts/math500_s5of10/math500_first_samples.jsonl.gz",
+   "sha256": "cac46d5b0c1d7269e73a76b2c5ca668fdefde2a5defb623bb7a2df1b8afb20a4",
+   "bytes": 113066,
+   "upstream_path": "exp8_math/eval/unedited/parts/math500_s5of10/math500_first_samples.jsonl.gz"
+  },
+  {
+   "path": "exp8_math/eval/unedited/parts/math500_s5of10/math500_per_problem.json",
+   "sha256": "6ceff65c9ee6b2be89cc6081bba3cd00202236116078c4ce8436f2dd96b7a310",
+   "bytes": 4239,
+   "upstream_path": "exp8_math/eval/unedited/parts/math500_s5of10/math500_per_problem.json"
+  },
+  {
+   "path": "exp8_math/eval/unedited/parts/math500_s5of10/scores.json",
+   "sha256": "1e3b4f117a2b46e7e9f83601d362e9c17ce6a8f5b5f1bc5cb0f9831ab4fa9944",
+   "bytes": 847,
+   "upstream_path": "exp8_math/eval/unedited/parts/math500_s5of10/scores.json"
+  },
+  {
+   "path": "exp8_math/eval/unedited/parts/math500_s6of10/math500_first_samples.jsonl.gz",
+   "sha256": "c65c554b11aba8e4a19097d77a6b558556971f896a9c0897b497da45a60ee4fc",
+   "bytes": 79303,
+   "upstream_path": "exp8_math/eval/unedited/parts/math500_s6of10/math500_first_samples.jsonl.gz"
+  },
+  {
+   "path": "exp8_math/eval/unedited/parts/math500_s6of10/math500_per_problem.json",
+   "sha256": "c85ec81f42a5d1fdf87d85304eaa91967b707526f65a79796d96f05aeb362fc3",
+   "bytes": 4235,
+   "upstream_path": "exp8_math/eval/unedited/parts/math500_s6of10/math500_per_problem.json"
+  },
+  {
+   "path": "exp8_math/eval/unedited/parts/math500_s6of10/scores.json",
+   "sha256": "ee54cc13bc5bf62a1579d82a51a7c5eb914502dd9f5c6935beeeb328ef360561",
+   "bytes": 845,
+   "upstream_path": "exp8_math/eval/unedited/parts/math500_s6of10/scores.json"
+  },
+  {
+   "path": "exp8_math/eval/unedited/parts/math500_s7of10/math500_first_samples.jsonl.gz",
+   "sha256": "67f7bde178a9e274bab4389499c8c77c439c2ed832e1369a5bea8cd0f37346bb",
+   "bytes": 98068,
+   "upstream_path": "exp8_math/eval/unedited/parts/math500_s7of10/math500_first_samples.jsonl.gz"
+  },
+  {
+   "path": "exp8_math/eval/unedited/parts/math500_s7of10/math500_per_problem.json",
+   "sha256": "e3d678c982b57c1734cb56fbcd571fc54bb55d83ac6e36717997749cf27bd937",
+   "bytes": 4140,
+   "upstream_path": "exp8_math/eval/unedited/parts/math500_s7of10/math500_per_problem.json"
+  },
+  {
+   "path": "exp8_math/eval/unedited/parts/math500_s7of10/scores.json",
+   "sha256": "89a6423f112680288a037d58c9b1042064cb4a2af4ace03261e4397b7d528e26",
+   "bytes": 847,
+   "upstream_path": "exp8_math/eval/unedited/parts/math500_s7of10/scores.json"
+  },
+  {
+   "path": "exp8_math/eval/unedited/parts/math500_s8of10/math500_first_samples.jsonl.gz",
+   "sha256": "7691ba5f0f07b2c9b83a68586a167b7621a680c7a565aa27098fd4a5fa00cd16",
+   "bytes": 92748,
+   "upstream_path": "exp8_math/eval/unedited/parts/math500_s8of10/math500_first_samples.jsonl.gz"
+  },
+  {
+   "path": "exp8_math/eval/unedited/parts/math500_s8of10/math500_per_problem.json",
+   "sha256": "3da289ba7e16a74b305aa5887f90a2ef0778f6d169984ca81e0e49efa5fe27e8",
+   "bytes": 4178,
+   "upstream_path": "exp8_math/eval/unedited/parts/math500_s8of10/math500_per_problem.json"
+  },
+  {
+   "path": "exp8_math/eval/unedited/parts/math500_s8of10/scores.json",
+   "sha256": "1998e370714b5fd8bca130071ece6563a0c06ed08daef3c9bfe9556f9a27334c",
+   "bytes": 846,
+   "upstream_path": "exp8_math/eval/unedited/parts/math500_s8of10/scores.json"
+  },
+  {
+   "path": "exp8_math/eval/unedited/parts/math500_s9of10/math500_first_samples.jsonl.gz",
+   "sha256": "a9d7aa126016439f6e4e7629f2275b15d277e5dc1fb594d9462c170eb6de9ca1",
+   "bytes": 85811,
+   "upstream_path": "exp8_math/eval/unedited/parts/math500_s9of10/math500_first_samples.jsonl.gz"
+  },
+  {
+   "path": "exp8_math/eval/unedited/parts/math500_s9of10/math500_per_problem.json",
+   "sha256": "ac7fd6c5fd9f7743368ad6086632b4ff3e01c0da371464450c7f760e28b5589a",
+   "bytes": 4237,
+   "upstream_path": "exp8_math/eval/unedited/parts/math500_s9of10/math500_per_problem.json"
+  },
+  {
+   "path": "exp8_math/eval/unedited/parts/math500_s9of10/scores.json",
+   "sha256": "2fda84abecbb441d444342c110688f0feb05b53da62e6cec634b9b0272d47c3d",
+   "bytes": 846,
+   "upstream_path": "exp8_math/eval/unedited/parts/math500_s9of10/scores.json"
+  },
+  {
+   "path": "exp8_math/runs/p50c/tool_calls.jsonl",
+   "sha256": "4d772ae69caeb1099ee8d134375baa5738c8bdce20bc44236acd466d8c76c597",
+   "bytes": 601037,
+   "upstream_path": "exp8_math/runs/p50c/tool_calls.jsonl"
+  }
+ ]
+}
